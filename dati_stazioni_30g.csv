@@ -5,8 +5,8 @@ Id,Lat,Long,ZonaGeo,Stazione Meteo
 4,42.385,13.868,1100,Villa Celiera
 5,42.095,13.871,1220,Pratola Peligna
 6,42.163,13.518,1330,Rocca di Mezzo Loc. Rovere
-7,42.203,13.526,1340,Rocca di Mezzo
-8,42.203,13.526,1350,Rocca di Mezzo Loc. Fonteavignone
+7,42.203408,13.517634,1340,Rocca di Mezzo
+8,42.255811,13.510469,1350,Rocca di Mezzo Loc. Fonteavignone
 9,42.249,13.693,1310,Civitaretegna
 10,42.276,13.638,1280,Prata d'Ansidonia
 11,42.073,14.03,1660,Passo San Leonardo
@@ -51,7 +51,6 @@ Id,Lat,Long,ZonaGeo,Stazione Meteo
 55,42.788,13.58,1010,Monte Piselli
 56,42.735,13.497,1020,Valle Castellana
 57,41.944,14.304,1620,Civitaluparella
-58,41.739,14.039,1980,Alfedena Scontrone 12
 59,41.996,14.072,1690,Campo di Giove - Impianti
 60,42.168,14.018,1630,Caramanico - Decontra
 61,42.228,13.759,1300,Collepietro
